@@ -7,10 +7,18 @@
 <p align="center"><strong>接手陌生仓库，交付第一个可审查的改动。</strong></p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Runtime-TypeScript%20%2B%20Node.js-1A636E?style=flat-square" alt="TypeScript + Node.js" />
+  <img src="https://img.shields.io/badge/Platform-Pi%20Extension%20%2B%20Git-201E1C?style=flat-square" alt="Pi Extension + Git" />
+  <img src="https://img.shields.io/badge/Safety-Human--Confirmed%20Tool%20Gates-2B7A58?style=flat-square" alt="Human-Confirmed Gates" />
+  <img src="https://img.shields.io/badge/Stage-Design%20%26%20Spec%20Baseline-52525B?style=flat-square" alt="Design Baseline" />
+</p>
+
+<p align="center">
   <a href="#结果预览">结果预览</a> ·
   <a href="#工作流">工作流</a> ·
   <a href="#系统架构">系统架构</a> ·
-  <a href="#评测方案">评测方案</a>
+  <a href="#评测方案">评测方案</a> ·
+  <a href="https://myhexu.xyz/">作者主页</a>
 </p>
 
 打开一个陌生仓库，最耗时的往往是确认改动该落在哪个模块、哪些测试能覆盖它、还有哪些行为依赖这个模块。CodeVoyager 面向开源贡献者和接手新模块的开发者，把一次具体的 Issue 整理成一条可审查的路径。每个定位附上源码位置，写入前确认范围，交接时交付 Git diff 与验证记录。
@@ -101,3 +109,23 @@ Pi 承担模型会话和工具调用生命周期。CodeVoyager 在扩展层组�
 ## 上游项目
 
 扩展设计参考 Pi 的编码 Agent 与 Extension 机制。 [Pi](https://github.com/earendil-works/pi)
+
+---
+
+<p align="center">
+  <strong><a href="https://myhexu.xyz/">Lexian</a> 独立作品矩阵</strong><br/>
+  <sub>桌面工作台 &amp; 开源教材：</sub>
+  <a href="https://github.com/LexianLix/Codara">构川 Codara</a> ·
+  <a href="https://github.com/LexianLix/foliora">阅屿 Foliora</a> ·
+  <a href="https://github.com/LexianLix/neiora">邻栖 Neiora</a> ·
+  <a href="https://github.com/LexianLix/OpenCS-Textbooks">知序 OpenCS</a> ·
+  <a href="https://github.com/LexianLix/asteria">Asteria</a><br/>
+  <sub>移动应用 &amp; 声场：</sub>
+  <a href="https://github.com/LexianLix/ondune">音潋 Ondune</a> ·
+  <a href="https://github.com/LexianLix/manxia">漫匣 Manxia</a> ·
+  <a href="https://github.com/LexianLix/echora">聆汐 Echora</a> ·
+  <a href="https://myhexu.xyz/hexu/">禾序 Hexu</a><br/>
+  <sub>AI 工程系统：</sub>
+  <a href="https://github.com/LexianLix/PromptMesh">PromptMesh</a> ·
+  <a href="https://github.com/LexianLix/CodeVoyager">CodeVoyager</a>
+</p>
